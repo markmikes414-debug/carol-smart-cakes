@@ -34,7 +34,7 @@ footer{background:#333; color:white; text-align:center; padding:20px; margin-top
 <body>
 
 <header>
-  <h1 id="typing"></h1>
+  <h1>carol smart cakes</h1>
   <p>Our bakery products are nature crafted with sweetness</p>
   <nav>
     <button class="active" onclick="filterProduct('all', this)">home</button>
@@ -62,17 +62,7 @@ footer{background:#333; color:white; text-align:center; padding:20px; margin-top
 </footer>
 
 <script>
-// 1. TYPING EFFECT
-let words = ["Carol Smart Cakes", "Fresh Cakes Daily", "Sweetness in Every Bite"];
-let wi=0, ci=0;
-function type(){
-  let w = words[wi];
-  document.getElementById("typing").textContent = w.slice(0, ci);
-  ci++;
-  if(ci > w.length){ ci=0; wi++; if(wi==words.length) wi=0; setTimeout(type, 1200); return; }
-  setTimeout(type, 100);
-}
-type();
+
 
 // 2. PRODUCTS DATA - CHANGE PRICES & IMAGES HERE
 let products = [
