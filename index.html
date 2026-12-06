@@ -28,13 +28,19 @@ nav button.active{background:#ff6b9d; color:white}
 .orderBtn{background:#25D366; color:white; border:none; padding:8px 15px; border-radius:20px; cursor:pointer; font-weight:bold}
 .reveal{opacity:0; transform:translateY(20px); transition:.6s}
 .reveal.show{opacity:1; transform:translateY(0)}
-footer{background:#333; color:white; text-align:center; padding:20px; margin-top:20px}
+footer{background:#333; color:white; text-align:center; padding:20px; margin-top:20px; padding-bottom:90px}
+.social{display:flex; gap:12px; justify-content:center; margin:15px 0; flex-wrap:wrap}
+.social a{text-decoration:none; color:white; padding:12px 20px; border-radius:25px; font-weight:bold; display:inline-block}
+.tiktok{background:#000; border:1px solid #fff}
+.whatsapp{background:#25D366}
+.callbtn{background:#ff6b9d}
+.float-wa{position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; text-decoration:none; box-shadow:0 4px 15px rgba(0,0,0,0.3); z-index:999}
 </style>
 </head>
 <body>
 
 <header>
-  <h1>carol smart cakes</h1>
+  <h1>Carol Smart Cakes</h1>
   <p>Our bakery products are nature crafted with sweetness</p>
   <nav>
     <button class="active" onclick="filterProduct('all', this)">home</button>
@@ -57,14 +63,19 @@ footer{background:#333; color:white; text-align:center; padding:20px; margin-top
 
 <footer>
   <h3>Carol Smart Cakes</h3>
-  <p>Location: Kampala | Call: 0700 000 000</p>
-  <p>Open Daily 8am - 8pm</p>
+  <p>Location: Kampala | Open Daily 8am - 8pm</p>
+  <div class="social">
+    <a class="tiktok" href="https://www.tiktok.com/@carolsmartcakes" target="_blank">🎵 Follow on TikTok</a>
+    <a class="whatsapp" href="https://wa.me/256794594778?text=Hello%20Carol%2C%20I%20want%20to%20order%20a%20cake" target="_blank">💬 Chat on WhatsApp</a>
+    <a class="callbtn" href="tel:+256794594778">📞 Call Carol</a>
+  </div>
+  <p>Follow us for new cakes every day!</p>
 </footer>
 
+<a class="float-wa" href="https://wa.me/256794594778?text=Hello%20Carol%2C%20I%20want%20to%20order%20a%20cake" target="_blank">💬</a>
+
 <script>
-
-
-// 2. PRODUCTS DATA - CHANGE PRICES & IMAGES HERE
+// PRODUCTS DATA - CHANGE PRICES & IMAGES HERE
 let products = [
   {name:"Birthday Cake", cat:"cakes", price:"50,000 UGX", img:"ck5.jpeg", desc:"Fresh cream cake"},
   {name:"Wedding Cake", cat:"cakes", price:"150,000 UGX", img:"ck4.jpeg", desc:"3 layers custom"},
@@ -90,7 +101,6 @@ function showProducts(list){
 }
 showProducts(products);
 
-// 3. FILTER
 function filterProduct(cat, btn){
   document.querySelectorAll("nav button").forEach(b=>b.classList.remove("active"));
   btn.classList.add("active");
@@ -98,19 +108,16 @@ function filterProduct(cat, btn){
   else showProducts(products.filter(p=>p.cat==cat));
 }
 
-// 4. SEARCH
 function searchProduct(){
   let q = document.getElementById("search").value.toLowerCase();
   showProducts(products.filter(p=>p.name.toLowerCase().includes(q)));
 }
 
-// 5. WHATSAPP ORDER - PUT CAROL'S REAL NUMBER HERE
 function orderWhatsApp(msg){
-  let number = "256794594778"; // change to Carol's number, no + , no 0 at start
+  let number = "256794594778";
   window.open("https://wa.me/"+number+"?text="+encodeURIComponent(msg), "_blank");
 }
 
-// 6. SCROLL ANIMATION
 window.addEventListener("scroll", ()=>{
   document.querySelectorAll(".reveal").forEach(el=>{
     if(el.getBoundingClientRect().top < window.innerHeight-50) el.classList.add("show");
