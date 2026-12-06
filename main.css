@@ -1,0 +1,246 @@
+﻿
+.container
+{
+background-color:rgba(100,100,100,0.4);
+height:200px;
+width:100%;
+border-radius:10px;
+text-align:center;
+}
+p
+{
+color:pink;
+margin-top:20px;
+font-size:50px;
+}
+#section2
+{
+background-color:rgb(0, 255, 255,0.9);
+width:100%;
+position:right;
+height: auto;
+border-radius:10px;
+margin-top:20px;
+}
+
+img
+{
+align:left;
+height:70px;
+}
+button
+{
+background-color:powderblue;
+border-radius:20px;
+height:40px;
+width:100px;
+margin-left:50px;
+}
+#section1
+{
+  background-color: rgba(255, 182, 193, 0.7); /* 0.7 = 70% opacity */
+  background-image: url('kc.jpeg');       /* your new cake image */
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  border-radius: 20px;
+  border: 2px solid #be70bb;
+}
+}
+p3
+{
+font-size:40px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background-image: url('mrk\ i.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 15px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  background: rgba(176, 190, 197, 0.9); 
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.header img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  border: 2px solid #ffd700;
+}
+
+.header h1 {
+  color: #f06292; /* pink */
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.header p {
+  color: #fff;
+  font-size: 16px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.buttons button {
+  background: #b2ebf2;
+  border: 2px solid #000;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.pink-box {
+  background: rgba(248, 187, 208, 0.92); /* pink with transparency */
+  padding: 25px;
+  border-radius: 12px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.pink-box h2 { margin-bottom: 10px; }
+.pink-box ul { margin-left: 20px; }
+
+/* Mobile fix */
+@media (max-width: 600px) {
+  body { background-attachment: scroll; }
+  .header h1 { font-size: 26px; }
+  .buttons button { font-size: 14px; padding: 8px 16px; }
+}
+.top-header {
+  position: relative; /* needed for absolute positioning */
+  text-align: center;
+  padding: 20px 10px;
+  background: rgba(0,0,0,0.3); /* semi-transparent so your bg shows */
+  border-radius: 10px;
+}
+
+.top-header h1 {
+  font-size: 32px;
+  color: rgb(248, 170, 183);
+  margin: 0;
+  padding-right: 80px; /* makes space so text doesn’t overlap logo */
+}
+
+.header-logo {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  width: 90px;
+  height: 60px;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .header-logo {
+    width: 45px;
+    height: 45px;
+    top: 8px;
+    right: 10px;
+  }
+  .top-header h1 {
+    padding-right: 60px;
+    font-size: 24px;
+  }
+}
+li
+{
+  font-size: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+quicklinks-container {
+  --top-site-backplate-color: rgb(255, 255, 255);
+  --top-site-column-gap: 6px;
+  --top-site-width: 79px;
+
+  flex: 1;
+  height: inherit;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, var(--top-site-width));
+  row-gap: 10px;
+  column-gap: var(--top-site-column-gap);
+  justify-content: center;
+
+  .quicklink {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: var(--top-site-width);
+    height: 60px;
+    box-sizing: border-box;
+    text-decoration: none;
+    align-items: center;
+    border: 1px solid transparent;
+
+    .quicklink-icon-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: var(--top-site-backplate-color);
+      border-radius: 20px;
+      width: 50px;
+      height: 50px;
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 4px 0px;
+    }
+
+    .quicklink-icon {
+      width: 30px;
+      height: 30px;
+    }
+
+    .quicklink-title {
+      max-width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      margin-block-start: 4px;
+      padding: 0;
+      text-overflow: ellipsis;
+      text-decoration: none;
+      color: var(--inspirational-neutral-foreground-rest);
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 18px;
+    }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  quicklinks-container {
+    --top-site-backplate-color: rgb(74, 74, 74);
+  }
+}

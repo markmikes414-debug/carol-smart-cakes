@@ -1,0 +1,19 @@
+﻿body {
+  background-image: url('mrk i.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  font-size:50px;
+}
+button
+{
+background-image: url('ck1.jpeg');
+height:100px;
+width:300px;
+border-radius:40px;
+margin-left:100px;
+margin-top:50px;
+border-color:pink;
+}

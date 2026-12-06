@@ -1,0 +1,75 @@
+﻿body
+{
+background-color:powderblue;
+}
+quicklinks-container {
+  --top-site-backplate-color: rgb(255, 255, 255);
+  --top-site-column-gap: 6px;
+  --top-site-width: 79px;
+
+  flex: 1;
+  height: inherit;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, var(--top-site-width));
+  row-gap: 10px;
+  column-gap: var(--top-site-column-gap);
+  justify-content: center;
+
+  .quicklink {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: var(--top-site-width);
+    height: 60px;
+    box-sizing: border-box;
+    text-decoration: none;
+    align-items: center;
+    border: 1px solid transparent;
+
+    .quicklink-icon-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: var(--top-site-backplate-color);
+      border-radius: 12px;
+      width: 36px;
+      height: 36px;
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 4px 0px;
+    }
+
+    .quicklink-icon {
+      width: 24px;
+      height: 24px;
+    }
+
+    .quicklink-title {
+      max-width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      margin-block-start: 4px;
+      padding: 0;
+      text-overflow: ellipsis;
+      text-decoration: none;
+      color: var(--inspirational-neutral-foreground-rest);
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 18px;
+    }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  quicklinks-container {
+    --top-site-backplate-color: rgb(74, 74, 74);
+  }
+}
+.image-container
+{
+  background-color: rgba(255, 182, 193, 0.7); 
+  background-image: url('kc.jpeg');       
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #ffd700;
+}
